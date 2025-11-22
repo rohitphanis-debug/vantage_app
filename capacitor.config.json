@@ -1,0 +1,20 @@
+{
+  "appId": "com.vantage.sports",
+  "appName": "Vantage",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#020617",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "dark",
+      "backgroundColor": "#020617"
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
