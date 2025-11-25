@@ -683,3 +683,4 @@ npx cap sync
 **App Version:** 1.0.0  
 **Package ID:** com.vantage.sports
 
+

@@ -72,3 +72,4 @@ npx cap open ios
 
 echo "✅ Xcode should now be open!"
 
+

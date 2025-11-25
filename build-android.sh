@@ -46,3 +46,4 @@ npx cap open android
 
 echo "✅ Android Studio should now be open!"
 
+

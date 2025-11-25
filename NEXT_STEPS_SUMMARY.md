@@ -650,3 +650,4 @@ COSTS:
 
 *Your Vantage app is technically complete and ready to go to market. All the tools, guides, and automation are in place. You've got this!*
 
+

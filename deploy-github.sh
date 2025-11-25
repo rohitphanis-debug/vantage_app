@@ -54,3 +54,4 @@ echo "6. Click Save"
 echo ""
 echo "Your site will be live at: https://YOUR_USERNAME.github.io/vantage-app"
 
+
